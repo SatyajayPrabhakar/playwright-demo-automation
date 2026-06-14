@@ -23,7 +23,7 @@ export class CartPage {
         
     }
 
-    async gotoCheckout() {
+    async goToCheckout() {
         await this.checkoutButton.click();
     }
 
